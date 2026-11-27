@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hermes — personal automation</title>
+<meta name="description" content="Hermes is a private, single-user automation tool that manages its owner's own YouTube channel. This site documents what it does and how it handles data.">
+<style>
+  :root { color-scheme: dark; }
+  body { margin:0; background:#0b0d10; color:#e6e9ef; font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; }
+  main { max-width:720px; margin:0 auto; padding:56px 24px 72px; }
+  h1 { font-size:30px; line-height:1.2; margin:0 0 8px; letter-spacing:-.02em; }
+  h2 { font-size:17px; margin:34px 0 8px; letter-spacing:.01em; }
+  p, li { color:#b9c0cc; }
+  a { color:#7fb2ff; text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  .lede { color:#dfe4ec; font-size:18px; }
+  .tag { display:inline-block; font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:#8b93a1; border:1px solid #232833; border-radius:999px; padding:3px 10px; margin-bottom:18px; }
+  footer { margin-top:44px; padding-top:18px; border-top:1px solid #1b2029; font-size:14px; color:#79808d; }
+</style>
+</head>
+<body>
+<main>
+  <span class="tag">Private tool</span>
+  <h1>Hermes</h1>
+  <p class="lede">Hermes is a personal automation assistant used by one person to run their own YouTube channel: scheduling Shorts, uploading them, and reading that channel's own analytics.</p>
+
+  <h2>What it does</h2>
+  <ul>
+    <li>Uploads videos to the owner's own YouTube channel using the YouTube Data API.</li>
+    <li>Reads that same channel's performance using the YouTube Analytics API.</li>
+    <li>Runs on the owner's own servers and Mac. It is not offered to the public and has no other users.</li>
+  </ul>
+
+  <h2>What it does not do</h2>
+  <ul>
+    <li>It does not access anyone else's YouTube account or data.</li>
+    <li>It does not collect, sell or share personal information, and it runs no advertising or tracking.</li>
+    <li>It does not read email, contacts, files or any Google service other than YouTube on the owner's own channel.</li>
+  </ul>
+
+  <h2>Data</h2>
+  <p>OAuth tokens are stored locally on the owner's own machines, are used only to authenticate to Google's APIs, and can be revoked at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. See the <a href="privacy.html">privacy policy</a> for detail.</p>
+
+  <footer>
+    Contact: <a href="mailto:cinethmarakawatte@gmail.com">cinethmarakawatte@gmail.com</a> &nbsp;·&nbsp;
+    <a href="privacy.html">Privacy</a> &nbsp;·&nbsp; <a href="terms.html">Terms</a>
+  </footer>
+</main>
+</body>
+</html>
